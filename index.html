@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="ro" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMERALD — Fine Jewelry Est. 2027 | Bijuterii Lucrate Manual de Alexandra</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Cormorant Garamond & Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome pentru iconițe fine -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FAF8F5',
+                        'cream-dark': '#F2EDE4',
+                        emerald: {
+                            950: '#06241A',
+                            900: '#0B3B2B',
+                            800: '#11523C',
+                            700: '#196E52',
+                        },
+                        gold: {
+                            300: '#E5CE9A',
+                            400: '#D4B675',
+                            500: '#C5A059',
+                            600: '#A6823E',
+                        },
+                        charcoal: '#1F2421'
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Montserrat"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Stilizare personalizată pentru eleganță și integrarea perfectă a logoului */
+        body {
+            background-color: #FAF8F5;
+            color: #1F2421;
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+        }
+
+        /* Integrare naturală a logoului pe fundalul crem */
+        .logo-blend {
+            mix-blend-mode: multiply;
+            filter: contrast(1.04) saturate(1.06);
+        }
+
+        /* Linii fine aurii */
+        .gold-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #C5A059, transparent);
+        }
+
+        /* Tranziții subtile pentru carduri */
+        .product-card:hover .product-img {
+            transform: scale(1.06);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF8F5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C5A059;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0B3B2B;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-emerald-900 selection:text-gold-300">
+
+    <!-- Bara de anunțuri superioară -->
+    <div class="bg-emerald-900 text-cream text-xs tracking-widest uppercase py-2.5 px-4 text-center font-light">
+        <span>Fiecare bijuterie este creată manual de Alexandra &bull; Livrare asigurată și certificat de autenticitate</span>
+    </div>
+
+    <!-- Navigație Principală -->
+    <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-gold-500/20 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-24">
+                
+                <!-- Meniu Stânga (Desktop) -->
+                <nav class="hidden md:flex space-x-8 text-xs uppercase tracking-[0.2em] font-medium text-charcoal">
+                    <a href="#povestea" class="hover:text-gold-600 transition-colors py-2">Povestea Alexandrei</a>
+                    <a href="#colectii" class="hover:text-gold-600 transition-colors py-2">Colecții</a>
+                    <a href="#pietre" class="hover:text-gold-600 transition-colors py-2">Pietre & Atelier</a>
+                </nav>
+
+                <!-- Buton Meniu Mobil -->
+                <div class="flex md:hidden">
+                    <button id="mobile-menu-btn" type="button" class="text-emerald-900 hover:text-gold-600 p-2 focus:outline-none" aria-label="Deschide meniul">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+
+                <!-- Logo Central -->
+                <a href="#" class="flex-shrink-0 flex items-center justify-center group">
+                    <div class="relative overflow-hidden rounded-lg px-2 py-1 transition-transform duration-500 group-hover:scale-105">
+                        <!-- Logo vectorial EMERALD cu smarald în locul literei A și EST. 2027 -->
+                        <svg viewBox="0 0 360 95" class="h-16 sm:h-20 w-auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="EMERALD Fine Jewelry Est. 2027">
+                            <defs>
+                                <linearGradient id="goldGradHeader" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#D4B675"/>
+                                    <stop offset="45%" stop-color="#A6823E"/>
+                                    <stop offset="75%" stop-color="#C5A059"/>
+                                    <stop offset="100%" stop-color="#8C6A2B"/>
+                                </linearGradient>
+                                <linearGradient id="emeraldBodyHeader" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#196E52"/>
+                                    <stop offset="50%" stop-color="#0B3B2B"/>
+                                    <stop offset="100%" stop-color="#06241A"/>
+                                </linearGradient>
+                                <linearGradient id="emeraldFacetHeader" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.45"/>
+                                    <stop offset="100%" stop-color="#06241A" stop-opacity="0.75"/>
+                                </linearGradient>
+                            </defs>
+
+                            <!-- Literele E M E R -->
+                            <text x="166" y="54" text-anchor="end" font-family="'Cormorant Garamond', Georgia, serif" font-size="48" font-weight="600" letter-spacing="3" fill="url(#goldGradHeader)">EMER</text>
+
+                            <!-- Piatra de Smarald (în locul literei A) -->
+                            <g transform="translate(173, 12)">
+                                <!-- Montură aurie octogonală -->
+                                <polygon points="7,0 25,0 32,7 32,41 25,48 7,48 0,41 0,7" fill="url(#goldGradHeader)"/>
+                                <!-- Corpul smaraldului -->
+                                <polygon points="8.5,2.5 23.5,2.5 29.5,8.5 29.5,39.5 23.5,45.5 8.5,45.5 2.5,39.5 2.5,8.5" fill="url(#emeraldBodyHeader)"/>
+                                <!-- Fațete interioare (Emerald Cut) -->
+                                <polygon points="11.5,8 20.5,8 24,11.5 24,36.5 20.5,40 11.5,40 8,36.5 8,11.5" fill="url(#emeraldFacetHeader)" stroke="#6EE7B7" stroke-width="0.6" stroke-opacity="0.6"/>
+                                <rect x="12" y="13" width="8" height="22" fill="#0B3B2B" stroke="#A7F3D0" stroke-width="0.5" stroke-opacity="0.55"/>
+                                <!-- Linii de reflexie a fațetelor -->
+                                <line x1="2.5" y1="8.5" x2="12" y2="13" stroke="#D1FAE5" stroke-width="0.5" stroke-opacity="0.5"/>
+                                <line x1="29.5" y1="8.5" x2="20" y2="13" stroke="#D1FAE5" stroke-width="0.5" stroke-opacity="0.5"/>
+                                <line x1="2.5" y1="39.5" x2="12" y2="35" stroke="#D1FAE5" stroke-width="0.5" stroke-opacity="0.5"/>
+                                <line x1="29.5" y1="39.5" x2="20" y2="35" stroke="#D1FAE5" stroke-width="0.5" stroke-opacity="0.5"/>
+                                <!-- Strălucire discretă -->
+                                <circle cx="7" cy="7" r="2.2" fill="#FFFFFF" opacity="0.85"/>
+                            </g>
+
+                            <!-- Literele L D -->
+                            <text x="213" y="54" text-anchor="start" font-family="'Cormorant Garamond', Georgia, serif" font-size="48" font-weight="600" letter-spacing="3" fill="url(#goldGradHeader)">LD</text>
+
+                            <!-- Subtitlu FINE JEWELRY EST. 2027 -->
+                            <text x="180" y="78" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="600" letter-spacing="4.2" fill="#9E7B36">FINE JEWELRY EST. 2027</text>
+                        </svg>
+                    </div>
+                </a>
+
+                <!-- Meniu Dreapta & Coș -->
+                <div class="flex items-center space-x-6 sm:space-x-8">
+                    <nav class="hidden md:flex space-x-8 text-xs uppercase tracking-[0.2em] font-medium text-charcoal">
+                        <a href="#comanda" class="hover:text-gold-600 transition-colors py-2">La Comandă</a>
+                        <a href="#contact" class="hover:text-gold-600 transition-colors py-2">Contact</a>
+                    </nav>
+
+                    <button id="cart-open-btn" class="relative p-2 text-emerald-900 hover:text-gold-600 transition-colors flex items-center gap-2 group" aria-label="Coș de cumpărături">
+                        <i class="fa-solid fa-bag-shopping text-lg"></i>
+                        <span class="hidden sm:inline text-xs uppercase tracking-widest font-medium">Coș</span>
+                        <span id="cart-badge" class="bg-emerald-900 text-gold-300 text-[10px] font-semibold w-5 h-5 rounded-full flex items-center justify-center group-hover:bg-gold-500 group-hover:text-white transition-colors">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Meniu Mobil Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-cream border-b border-gold-500/20 px-6 pt-4 pb-6 space-y-4">
+            <a href="#povestea" class="block text-xs uppercase tracking-[0.2em] py-2 border-b border-gold-500/10 text-charcoal hover:text-gold-600">Povestea Alexandrei</a>
+            <a href="#colectii" class="block text-xs uppercase tracking-[0.2em] py-2 border-b border-gold-500/10 text-charcoal hover:text-gold-600">Colecții Lucrate Manual</a>
+            <a href="#pietre" class="block text-xs uppercase tracking-[0.2em] py-2 border-b border-gold-500/10 text-charcoal hover:text-gold-600">Pietre Prețioase & Semiprețioase</a>
+            <a href="#comanda" class="block text-xs uppercase tracking-[0.2em] py-2 border-b border-gold-500/10 text-charcoal hover:text-gold-600">Bijuterii la Comandă</a>
+            <a href="#contact" class="block text-xs uppercase tracking-[0.2em] py-2 text-charcoal hover:text-gold-600">Contact</a>
+        </div>
+    </header>
+
+    <!-- Secțiunea Hero -->
+    <section class="relative overflow-hidden bg-cream pt-10 pb-20 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Text Hero -->
+                <div class="lg:col-span-6 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-3 px-4 py-1.5 rounded-full bg-emerald-900/5 border border-emerald-900/15">
+                        <span class="w-2 h-2 rounded-full bg-emerald-800"></span>
+                        <span class="text-[11px] uppercase tracking-[0.25em] text-emerald-900 font-medium">Atelier de Bijuterii Unicat &bull; Est. 2027</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-medium text-emerald-950 leading-[1.15]">
+                        Frumusețea pură a pietrelor naturale, <span class="italic text-gold-600">făurită manual</span> cu suflet.
+                    </h1>
+
+                    <p class="text-sm sm:text-base text-charcoal/80 font-light leading-relaxed max-w-xl mx-auto lg:mx-0">
+                        Fiecare creație <strong>EMERALD</strong> ia naștere în atelierul fondatoarei <strong>Alexandra</strong>, unde smaraldele vibrante, safirele adânci și pietrele semiprețioase atent selecționate sunt montate manual în aur și argint nobil.
+                    </p>
+
+                    <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#colectii" class="w-full sm:w-auto px-8 py-4 bg-emerald-900 text-cream text-xs uppercase tracking-[0.2em] font-medium rounded-lg hover:bg-emerald-800 transition-all shadow-lg shadow-emerald-900/15 text-center">
+                            Explorează Colecția
+                        </a>
+                        <a href="#comanda" class="w-full sm:w-auto px-8 py-4 border border-gold-500 text-emerald-950 text-xs uppercase tracking-[0.2em] font-medium rounded-lg hover:bg-gold-500/10 transition-all text-center">
+                            Creează o Piesă Unicat
+                        </a>
+                    </div>
+
+                    <!-- Indicatori de încredere -->
+                    <div class="pt-8 grid grid-cols-3 gap-4 border-t border-gold-500/20 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-serif text-2xl font-semibold text-emerald-900">100%</p>
+                            <p class="text-[11px] uppercase tracking-wider text-charcoal/70 mt-0.5">Lucrat Manual</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl font-semibold text-emerald-900">Naturale</p>
+                            <p class="text-[11px] uppercase tracking-wider text-charcoal/70 mt-0.5">Pietre Certificate</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl font-semibold text-emerald-900">Unicat</p>
+                            <p class="text-[11px] uppercase tracking-wider text-charcoal/70 mt-0.5">Ediții Limitate</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vizual Hero cu Logo & Bijuterii -->
+                <div class="lg:col-span-6 relative">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-gold-500/30 bg-emerald-950 aspect-[4/5] max-w-md mx-auto">
+                        <img 
+                            src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=85" 
+                            alt="Inel cu smarald lucrat manual în atelierul EMERALD" 
+                            class="w-full h-full object-cover opacity-90"
+                            onerror="this.src='https://placehold.co/800x1000/0B3B2B/C5A059?text=EMERALD+Fine+Jewelry'"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-emerald-950/20 to-transparent"></div>
+                        
+                        <!-- Card flotant cu semnătura Alexandrei -->
+                        <div class="absolute bottom-6 left-6 right-6 bg-cream/95 backdrop-blur-md p-5 rounded-xl border border-gold-500/40 shadow-lg">
+                            <p class="font-serif italic text-lg text-emerald-950">
+                                „Fiecare piatră are propria ei vibrație și poveste. Rolul meu este să îi ofer montura care o lasă să strălucească.”
+                            </p>
+                            <div class="mt-3 flex items-center justify-between">
+                                <span class="text-xs uppercase tracking-[0.2em] text-gold-600 font-semibold">— Alexandra, Fondator & Artizan</span>
+                                <span class="text-emerald-900 text-xs"><i class="fa-solid fa-gem"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="gold-divider max-w-5xl mx-auto"></div>
+
+    <!-- Secțiunea Povestea Alexandrei -->
+    <section id="povestea" class="py-20 lg:py-28 bg-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                
+                <!-- Imagine Atelier / Artizan -->
+                <div class="lg:col-span-5 order-2 lg:order-1">
+                    <div class="relative">
+                        <div class="rounded-2xl overflow-hidden shadow-xl border border-gold-500/30 aspect-[3/4]">
+                            <img 
+                                src="https://images.unsplash.com/photo-1589128777073-263566ae5e4d?auto=format&fit=crop&w=800&q=85" 
+                                alt="Alexandra lucrând manual bijuterii cu pietre prețioase" 
+                                class="w-full h-full object-cover"
+                                onerror="this.src='https://placehold.co/600x800/11523C/FAF8F5?text=Atelier+Alexandra'"
+                            >
+                        </div>
+                        <!-- Medalion decorativ cu Logo -->
+                        <div class="hidden sm:flex flex-col items-center justify-center absolute -bottom-8 -right-8 w-44 h-44 rounded-full bg-cream border-2 border-gold-500 shadow-xl p-4 text-center">
+                            <svg viewBox="0 0 360 95" class="w-36 h-auto" xmlns="http://www.w3.org/2000/svg" aria-label="Emblema EMERALD Est. 2027">
+                                <text x="166" y="54" text-anchor="end" font-family="'Cormorant Garamond', Georgia, serif" font-size="48" font-weight="600" letter-spacing="3" fill="#A6823E">EMER</text>
+                                <g transform="translate(173, 12)">
+                                    <polygon points="7,0 25,0 32,7 32,41 25,48 7,48 0,41 0,7" fill="#C5A059"/>
+                                    <polygon points="8.5,2.5 23.5,2.5 29.5,8.5 29.5,39.5 23.5,45.5 8.5,45.5 2.5,39.5 2.5,8.5" fill="#0B3B2B"/>
+                                    <rect x="12" y="13" width="8" height="22" fill="#196E52" stroke="#A7F3D0" stroke-width="0.6"/>
+                                </g>
+                                <text x="213" y="54" text-anchor="start" font-family="'Cormorant Garamond', Georgia, serif" font-size="48" font-weight="600" letter-spacing="3" fill="#A6823E">LD</text>
+                                <text x="180" y="78" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="600" letter-spacing="4" fill="#9E7B36">FINE JEWELRY EST. 2027</text>
+                            </svg>
+                            <span class="text-[9px] uppercase tracking-[0.2em] text-emerald-900 mt-1 font-medium">Făurit de Alexandra</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text Poveste -->
+                <div class="lg:col-span-7 order-1 lg:order-2 space-y-6">
+                    <span class="text-xs uppercase tracking-[0.25em] text-gold-600 font-semibold block">Fondator & Maestru Artizan</span>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-serif text-emerald-950 leading-tight">
+                        Pasiunea Alexandrei pentru <span class="italic text-emerald-800">arta bijuteriei autentice</span>
+                    </h2>
+                    
+                    <div class="space-y-4 text-sm sm:text-base text-charcoal/80 font-light leading-relaxed">
+                        <p>
+                            Numele meu este <strong>Alexandra</strong>, iar în anul <strong>2027</strong> am transformat o pasiune de o viață pentru mineralogie și orfevrărie în brandul <strong>EMERALD</strong>. Într-o lume a producției de masă, am ales drumul răbdării, al detaliului fin și al respectului față de pietrele naturale.
+                        </p>
+                        <p>
+                            Fiecare inel, colier, pereche de cercei sau brățară din colecțiile EMERALD este <strong>lucrată integral manual de mine</strong>, de la topirea și modelarea metalului prețios până la țintuirea delicată a fiecărei pietre. Nu folosesc două pietre identice — fiecare smarald, safir, rubin, ametist sau turmalină are incluziunile și nuanțele sale irepetabile.
+                        </p>
+                        <p>
+                            Atunci când porți o bijuterie EMERALD, porți o piesă de artă purtabilă, creată cu grijă pentru a deveni o moștenire de familie.
+                        </p>
+                    </div>
+
+                    <div class="pt-4 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="p-5 rounded-xl bg-cream-dark/70 border border-gold-500/20">
+                            <div class="text-emerald-900 text-lg mb-2"><i class="fa-solid fa-hand-sparkles"></i></div>
+                            <h3 class="font-serif text-xl font-semibold text-emerald-950">Meșteșug Autentic</h3>
+                            <p class="text-xs text-charcoal/75 mt-1 leading-relaxed">Fiecare montură este modelată, șlefuită și finisată manual în atelierul nostru.</p>
+                        </div>
+                        <div class="p-5 rounded-xl bg-cream-dark/70 border border-gold-500/20">
+                            <div class="text-gold-600 text-lg mb-2"><i class="fa-solid fa-certificate"></i></div>
+                            <h3 class="font-serif text-xl font-semibold text-emerald-950">Selecție Riguroasă</h3>
+                            <p class="text-xs text-charcoal/75 mt-1 leading-relaxed">Lucrăm exclusiv cu pietre prețioase și semiprețioase naturale, netratate artificial.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Secțiunea Colecții & Catalog Interactiv -->
+    <section id="colectii" class="py-20 lg:py-28 bg-cream-dark/50 border-y border-gold-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Antet Secțiune -->
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-12">
+                <span class="text-xs uppercase tracking-[0.25em] text-gold-600 font-semibold">Creații Unicat</span>
+                <h2 class="text-3xl sm:text-5xl font-serif text-emerald-950">Colecția de Bijuterii Lucrate Manual</h2>
+                <p class="text-sm text-charcoal/75 font-light">
+                    Descoperă piesele disponibile în atelier. Filtrează după tipul bijuteriei sau după categoria pietrelor naturale folosite de Alexandra.
+                </p>
+            </div>
+
+            <!-- Filtre Interactive -->
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4 mb-10 pb-6 border-b border-gold-500/20">
+                <!-- Filtre Categorie -->
+                <div class="flex flex-wrap justify-center gap-2" id="category-filters">
+                    <button data-category="all" class="filter-cat-btn active px-5 py-2.5 rounded-full text-xs uppercase tracking-widest font-medium bg-emerald-900 text-cream transition-all">
+                        Toate Piesele
+                    </button>
+                    <button data-category="inele" class="filter-cat-btn px-5 py-2.5 rounded-full text-xs uppercase tracking-widest font-medium bg-cream text-charcoal border border-gold-500/30 hover:border-emerald-900 transition-all">
+                        Inele
+                    </button>
+                    <button data-category="coliere" class="filter-cat-btn px-5 py-2.5 rounded-full text-xs uppercase tracking-widest font-medium bg-cream text-charcoal border border-gold-500/30 hover:border-emerald-900 transition-all">
+                        Coliere
+                    </button>
+                    <button data-category="cercei" class="filter-cat-btn px-5 py-2.5 rounded-full text-xs uppercase tracking-widest font-medium bg-cream text-charcoal border border-gold-500/30 hover:border-emerald-900 transition-all">
+                        Cercei
+                    </button>
+                    <button data-category="bratari" class="filter-cat-btn px-5 py-2.5 rounded-full text-xs uppercase tracking-widest font-medium bg-cream text-charcoal border border-gold-500/30 hover:border-emerald-900 transition-all">
+                        Brățări
+                    </button>
+                </div>
+
+                <!-- Filtru Tip Piatră -->
+                <div class="flex items-center gap-3">
+                    <label for="stone-filter" class="text-xs uppercase tracking-wider text-charcoal/70">Pietre:</label>
+                    <select id="stone-filter" class="bg-cream border border-gold-500/40 rounded-lg px-4 py-2 text-xs uppercase tracking-wider text-emerald-950 focus:outline-none focus:border-emerald-900">
+                        <option value="all">Toate Pietrele</option>
+                        <option value="pretioase">Pietre Prețioase (Smarald, Safir, Rubin)</option>
+                        <option value="semipretioase">Pietre Semiprețioase (Ametist, Cuarț, Acvamarin)</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Grid Produse -->
+            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Produsele sunt randate dinamic prin JavaScript -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Secțiunea Ghidul Pietrelor Naturale -->
+    <section id="pietre" class="py-20 lg:py-28 bg-emerald-950 text-cream relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Gemologie & Semnificație</span>
+                <h2 class="text-3xl sm:text-5xl font-serif text-cream">Pietre Prețioase & Semiprețioase</h2>
+                <p class="text-sm text-cream/75 font-light">
+                    Fiecare mineral ales de Alexandra este verificat pentru claritate, culoare și energie naturală.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Piatra 1 -->
+                <div class="p-7 rounded-2xl bg-emerald-900/50 border border-gold-500/25 hover:border-gold-400 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-800/80 border border-gold-400/40 flex items-center justify-center text-gold-300 text-xl mb-5">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <span class="text-[10px] uppercase tracking-widest text-gold-400">Piatră Prețioasă</span>
+                    <h3 class="font-serif text-2xl text-cream mt-1 mb-3">Smarald Natural</h3>
+                    <p class="text-xs text-cream/75 leading-relaxed font-light">
+                        Piatra semnătură a atelierului nostru. Simbol al renașterii, iubirii profunde și înțelepciunii, cu nuanțe intense de verde regal.
+                    </p>
+                </div>
+
+                <!-- Piatra 2 -->
+                <div class="p-7 rounded-2xl bg-emerald-900/50 border border-gold-500/25 hover:border-gold-400 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-blue-950/80 border border-gold-400/40 flex items-center justify-center text-blue-300 text-xl mb-5">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <span class="text-[10px] uppercase tracking-widest text-gold-400">Piatră Prețioasă</span>
+                    <h3 class="font-serif text-2xl text-cream mt-1 mb-3">Safir & Rubin</h3>
+                    <p class="text-xs text-cream/75 leading-relaxed font-light">
+                        Corindonuri nobile de o duritate excepțională. Safirul aduce claritate și noblețe, iar rubinul pasiune și vitalitate.
+                    </p>
+                </div>
+
+                <!-- Piatra 3 -->
+                <div class="p-7 rounded-2xl bg-emerald-900/50 border border-gold-500/25 hover:border-gold-400 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-purple-950/80 border border-gold-400/40 flex items-center justify-center text-purple-300 text-xl mb-5">
+                        <i class="fa-solid fa-sparkles"></i>
+                    </div>
+                    <span class="text-[10px] uppercase tracking-widest text-gold-400">Piatră Semiprețioasă</span>
+                    <h3 class="font-serif text-2xl text-cream mt-1 mb-3">Ametist & Turmalină</h3>
+                    <p class="text-xs text-cream/75 leading-relaxed font-light">
+                        Cristale cu o paletă cromatică fascinantă, de la violet imperial la roz delicat și verde pădure, montate în creații expresive.
+                    </p>
+                </div>
+
+                <!-- Piatra 4 -->
+                <div class="p-7 rounded-2xl bg-emerald-900/50 border border-gold-500/25 hover:border-gold-400 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-teal-950/80 border border-gold-400/40 flex items-center justify-center text-teal-200 text-xl mb-5">
+                        <i class="fa-solid fa-water"></i>
+                    </div>
+                    <span class="text-[10px] uppercase tracking-widest text-gold-400">Piatră Semiprețioasă</span>
+                    <h3 class="font-serif text-2xl text-cream mt-1 mb-3">Acvamarin & Cuarț Roz</h3>
+                    <p class="text-xs text-cream/75 leading-relaxed font-light">
+                        Transparențe cristaline ce evocă liniștea apei și delicatețea feminității, ideale pentru bijuterii purtate zi de zi.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secțiunea Bijuterii la Comandă (Bespoke) -->
+    <section id="comanda" class="py-20 lg:py-28 bg-cream">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-cream-dark/70 rounded-3xl p-8 sm:p-12 lg:p-16 border border-gold-500/30 shadow-xl">
+                <div class="text-center max-w-2xl mx-auto space-y-3 mb-10">
+                    <span class="text-xs uppercase tracking-[0.25em] text-gold-600 font-semibold">Serviciu Bespoke</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif text-emerald-950">Comandă o Bijuterie Unicat de la Alexandra</h2>
+                    <p class="text-sm text-charcoal/75 font-light">
+                        Visezi la un inel de logodnă cu smarald sau la un colier cu piatra ta norocoasă? Spune-i Alexandrei ce îți dorești, iar ea va schița și făuri piesa special pentru tine.
+                    </p>
+                </div>
+
+                <form id="custom-order-form" class="space-y-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-charcoal mb-2 font-medium">Numele Tău *</label>
+                            <input type="text" required placeholder="Ex: Elena Popescu" class="w-full px-4 py-3 rounded-lg bg-cream border border-gold-500/30 text-sm focus:outline-none focus:border-emerald-900">
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-charcoal mb-2 font-medium">Email sau Telefon *</label>
+                            <input type="text" required placeholder="Ex: elena@email.ro / 07xx xxx xxx" class="w-full px-4 py-3 rounded-lg bg-cream border border-gold-500/30 text-sm focus:outline-none focus:border-emerald-900">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-charcoal mb-2 font-medium">Tip Bijuterie</label>
+                            <select class="w-full px-4 py-3 rounded-lg bg-cream border border-gold-500/30 text-sm focus:outline-none focus:border-emerald-900">
+                                <option>Inel / Inel de Logodnă</option>
+                                <option>Colier / Pandantiv</option>
+                                <option>Cercei</option>
+                                <option>Brățară</option>
+                                <option>Set Complet</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-charcoal mb-2 font-medium">Metal Preferat</label>
+                            <select class="w-full px-4 py-3 rounded-lg bg-cream border border-gold-500/30 text-sm focus:outline-none focus:border-emerald-900">
+                                <option>Aur Galben 14K</option>
+                                <option>Aur Galben 18K</option>
+                                <option>Aur Alb 14K / 18K</option>
+                                <option>Argint 925 Masiv</option>
+                                <option>Argint 925 Placat cu Aur</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-charcoal mb-2 font-medium">Piatra Dorită</label>
+                            <select class="w-full px-4 py-3 rounded-lg bg-cream border border-gold-500/30 text-sm focus:outline-none focus:border-emerald-900">
+                                <option>Smarald Natural</option>
+                                <option>Safir Albastru / Roz</option>
+                                <option>Rubin Natural</option>
+                                <option>Ametist</option>
+                                <option>Acvamarin</option>
+                                <option>Cuarț Roz / Turmalină</option>
+                                <option>Altă piatră (specific în mesaj)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-charcoal mb-2 font-medium">Detalii & Povestea Bijuteriei Tale</label>
+                        <textarea rows="4" required placeholder="Descrie stilul dorit, dimensiunea aproximativă sau ocazia specială..." class="w-full px-4 py-3 rounded-lg bg-cream border border-gold-500/30 text-sm focus:outline-none focus:border-emerald-900"></textarea>
+                    </div>
+
+                    <div class="text-center pt-2">
+                        <button type="submit" class="px-10 py-4 bg-emerald-900 text-cream text-xs uppercase tracking-[0.2em] font-medium rounded-lg hover:bg-emerald-800 transition-all shadow-lg">
+                            Trimite Cererea către Alexandra
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-cream-dark border-t border-gold-500/30 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-gold-500/20">
+                
+                <!-- Coloana Logo -->
+                <div class="md:col-span-5 space-y-4">
+                    <svg viewBox="0 0 360 95" class="h-24 w-auto -ml-3" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="EMERALD Fine Jewelry Est. 2027">
+                        <text x="166" y="54" text-anchor="end" font-family="'Cormorant Garamond', Georgia, serif" font-size="48" font-weight="600" letter-spacing="3" fill="#A6823E">EMER</text>
+                        <g transform="translate(173, 12)">
+                            <polygon points="7,0 25,0 32,7 32,41 25,48 7,48 0,41 0,7" fill="#C5A059"/>
+                            <polygon points="8.5,2.5 23.5,2.5 29.5,8.5 29.5,39.5 23.5,45.5 8.5,45.5 2.5,39.5 2.5,8.5" fill="#0B3B2B"/>
+                            <polygon points="11.5,8 20.5,8 24,11.5 24,36.5 20.5,40 11.5,40 8,36.5 8,11.5" fill="#196E52" stroke="#6EE7B7" stroke-width="0.6"/>
+                            <rect x="12" y="13" width="8" height="22" fill="#0B3B2B" stroke="#A7F3D0" stroke-width="0.5"/>
+                            <circle cx="7" cy="7" r="2.2" fill="#FFFFFF" opacity="0.85"/>
+                        </g>
+                        <text x="213" y="54" text-anchor="start" font-family="'Cormorant Garamond', Georgia, serif" font-size="48" font-weight="600" letter-spacing="3" fill="#A6823E">LD</text>
+                        <text x="180" y="78" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="600" letter-spacing="4.2" fill="#9E7B36">FINE JEWELRY EST. 2027</text>
+                    </svg>
+                    <p class="text-xs text-charcoal/75 leading-relaxed max-w-sm font-light">
+                        Bijuterii fine cu pietre prețioase și semiprețioase naturale, lucrate manual cu pasiune de fondatoarea <strong>Alexandra</strong>. Fiecare piesă vine însoțită de certificat de garanție și ambalaj de lux.
+                    </p>
+                </div>
+
+                <!-- Linkuri Rapide -->
+                <div class="md:col-span-3 space-y-3">
+                    <h4 class="font-serif text-lg font-semibold text-emerald-950">Navigare</h4>
+                    <ul class="space-y-2 text-xs text-charcoal/80">
+                        <li><a href="#povestea" class="hover:text-gold-600 transition-colors">Povestea Alexandrei</a></li>
+                        <li><a href="#colectii" class="hover:text-gold-600 transition-colors">Colecții Disponibile</a></li>
+                        <li><a href="#pietre" class="hover:text-gold-600 transition-colors">Ghidul Pietrelor Naturale</a></li>
+                        <li><a href="#comanda" class="hover:text-gold-600 transition-colors">Bijuterii la Comandă</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Atelier -->
+                <div class="md:col-span-4 space-y-3">
+                    <h4 class="font-serif text-lg font-semibold text-emerald-950">Atelierul EMERALD</h4>
+                    <ul class="space-y-2.5 text-xs text-charcoal/80">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-user text-gold-600 w-4"></i>
+                            <span>Fondator & Artizan: <strong>Alexandra</strong></span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-location-dot text-gold-600 w-4"></i>
+                            <span>Showroom & Atelier Privé, România (cu programare)</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-gold-600 w-4"></i>
+                            <span>contact@emerald-jewelry.ro</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-gold-600 w-4"></i>
+                            <span>+40 722 000 000</span>
+                        </li>
+                    </ul>
+                    <div class="pt-3 flex space-x-4 text-emerald-900">
+                        <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-full border border-gold-500/40 flex items-center justify-center hover:bg-emerald-900 hover:text-cream transition-colors">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" aria-label="Facebook" class="w-9 h-9 rounded-full border border-gold-500/40 flex items-center justify-center hover:bg-emerald-900 hover:text-cream transition-colors">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" aria-label="TikTok" class="w-9 h-9 rounded-full border border-gold-500/40 flex items-center justify-center hover:bg-emerald-900 hover:text-cream transition-colors">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-[11px] text-charcoal/60 gap-4">
+                <p>&copy; 2027 EMERALD Fine Jewelry. Fondat de Alexandra. Toate drepturile rezervate.</p>
+                <p>Creat cu pasiune pentru pietre prețioase autentice.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Detalii Produs (Quick View) -->
+    <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-emerald-950/70 backdrop-blur-sm p-4">
+        <div class="bg-cream rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl border border-gold-500/40 relative animate-fade-in">
+            <button id="close-product-modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-cream/90 text-emerald-950 hover:bg-emerald-900 hover:text-cream flex items-center justify-center transition-colors z-10">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div id="product-modal-content" class="grid grid-cols-1 md:grid-cols-2">
+                <!-- Conținut injectat dinamic -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Drawer Coș de Cumpărături -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+        <div id="cart-backdrop" class="absolute inset-0 bg-emerald-950/60 backdrop-blur-xs"></div>
+        <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-cream shadow-2xl border-l border-gold-500/30 flex flex-col justify-between p-6">
+            <div>
+                <div class="flex items-center justify-between pb-4 border-b border-gold-500/20">
+                    <h3 class="font-serif text-2xl text-emerald-950">Coșul Tău EMERALD</h3>
+                    <button id="cart-close-btn" class="p-2 text-charcoal hover:text-emerald-900">
+                        <i class="fa-solid fa-xmark text-lg"></i>
+                    </button>
+                </div>
+
+                <div id="cart-items-container" class="py-6 space-y-4 max-h-[60vh] overflow-y-auto">
+                    <!-- Produsele din coș -->
+                </div>
+            </div>
+
+            <div class="pt-4 border-t border-gold-500/20 space-y-4">
+                <div class="flex justify-between items-center text-sm">
+                    <span class="uppercase tracking-wider text-charcoal/70">Total Estimat:</span>
+                    <span id="cart-total" class="font-serif text-2xl font-semibold text-emerald-950">0 RON</span>
+                </div>
+                <p class="text-[11px] text-charcoal/60">Include ambalaj cadou EMERALD și certificat de autenticitate semnat de Alexandra.</p>
+                <button id="checkout-btn" class="w-full py-4 bg-emerald-900 text-cream text-xs uppercase tracking-[0.2em] font-medium rounded-lg hover:bg-emerald-800 transition-colors">
+                    Finalizează Comanda
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notificare Toast Elegantă (Înlocuiește alert()) -->
+    <div id="toast-notification" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-emerald-950 text-cream px-6 py-4 rounded-xl shadow-2xl border border-gold-500/50 flex items-center gap-3 max-w-sm">
+            <i class="fa-solid fa-gem text-gold-400"></i>
+            <p id="toast-message" class="text-xs leading-relaxed"></p>
+        </div>
+    </div>
+
+    <script>
+        // Baza de date cu bijuteriile lucrate manual de Alexandra
+        const products = [
+            {
+                id: 1,
+                name: "Inel Imperial „Smarald Regal”",
+                category: "inele",
+                stoneType: "pretioase",
+                stoneLabel: "Smarald Natural Columbia & Aur 18K",
+                price: 3450,
+                image: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=80",
+                description: "Piesa emblemă a colecției EMERALD. Un smarald natural tăietură octogonală (emerald-cut) de 1.20 ct, montat manual în aur galben de 18K.",
+                artisanNote: "Am ales acest smarald pentru nuanța sa de verde profund și am lucrat manual ghearele de prindere pentru a-i proteja colțurile delicate."
+            },
+            {
+                id: 2,
+                name: "Colier „Lacrimă de Safir”",
+                category: "coliere",
+                stoneType: "pretioase",
+                stoneLabel: "Safir Albastru Natural & Aur 14K",
+                price: 2680,
+                image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=80",
+                description: "Pandantiv fin lucrat manual cu un safir albastru natural fațetat, suspendat pe un lanț delicat din aur galben de 14K.",
+                artisanNote: "Un colier minimalist, gândit să se așeze exact la baza gâtului și să capteze lumina la fiecare mișcare."
+            },
+            {
+                id: 3,
+                name: "Cercei „Grădina cu Ametist”",
+                category: "cercei",
+                stoneType: "semipretioase",
+                stoneLabel: "Ametist Natural & Argint Placat cu Aur",
+                price: 890,
+                image: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=80",
+                description: "Cercei drop făuriți manual din argint 925 placat cu aur de 18K, puși în valoare de două cristale de ametist violet intens.",
+                artisanNote: "Am texturat manual suprafața metalului pentru un aspect organic, inspirat de bijuteriile antice."
+            },
+            {
+                id: 4,
+                name: "Brățară „Armonie de Cuarț & Turmalină”",
+                category: "bratari",
+                stoneType: "semipretioase",
+                stoneLabel: "Cuarț Roz, Turmalină Verde & Aur 14K",
+                price: 1150,
+                image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=700&q=80",
+                description: "Brățară fină realizată manual cu pietre semiprețioase fațetate în nuanțe pastelate și elemente din aur 14K.",
+                artisanNote: "Combinația dintre cuarțul roz și turmalina verde aduce echilibru cromatic și o notă romantică."
+            },
+            {
+                id: 5,
+                name: "Inel „Pasiune de Rubin”",
+                category: "inele",
+                stoneType: "pretioase",
+                stoneLabel: "Rubin Natural & Aur Galben 14K",
+                price: 2950,
+                image: "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=700&q=80",
+                description: "Inel statement cu rubin natural oval, încadrat într-o montură realizată integral manual în atelierul Alexandra.",
+                artisanNote: "Fiecare verigă este forjată manual pentru un confort desăvârșit pe deget."
+            },
+            {
+                id: 6,
+                name: "Colier „Orizont Acvamarin”",
+                category: "coliere",
+                stoneType: "semipretioase",
+                stoneLabel: "Acvamarin Brut & Argint 925",
+                price: 980,
+                image: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=700&q=80",
+                description: "Cristal natural de acvamarin în formă organică, îmbrăcat manual în argint 925 șlefuit oglindă.",
+                artisanNote: "Am păstrat forma naturală a cristalului de acvamarin astfel încât nicio altă bijuterie din lume să nu fie identică."
+            }
+        ];
+
+        // Stare aplicație
+        let currentCategory = 'all';
+        let currentStone = 'all';
+        let cart = [];
+
+        // Referințe DOM
+        const productsGrid = document.getElementById('products-grid');
+        const categoryBtns = document.querySelectorAll('.filter-cat-btn');
+        const stoneFilter = document.getElementById('stone-filter');
+        const cartDrawer = document.getElementById('cart-drawer');
+        const cartItemsContainer = document.getElementById('cart-items-container');
+        const cartTotalEl = document.getElementById('cart-total');
+        const cartBadgeEl = document.getElementById('cart-badge');
+        const productModal = document.getElementById('product-modal');
+        const productModalContent = document.getElementById('product-modal-content');
+
+        // Funcție afișare notificări elegante (fără alert)
+        function showToast(message) {
+            const toast = document.getElementById('toast-notification');
+            const toastMsg = document.getElementById('toast-message');
+            toastMsg.textContent = message;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3800);
+        }
+
+        // Randare produse filtrate
+        function renderProducts() {
+            const filtered = products.filter(p => {
+                const matchCat = currentCategory === 'all' || p.category === currentCategory;
+                const matchStone = currentStone === 'all' || p.stoneType === currentStone;
+                return matchCat && matchStone;
+            });
+
+            if (filtered.length === 0) {
+                productsGrid.innerHTML = `
+                    <div class="col-span-full text-center py-12">
+                        <p class="font-serif text-2xl text-emerald-950">Nu am găsit bijuterii pentru această combinație.</p>
+                        <p class="text-xs text-charcoal/70 mt-2">Poți solicita însă o piesă personalizată în secțiunea „La Comandă”.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            productsGrid.innerHTML = filtered.map(product => `
+                <div class="product-card group bg-cream rounded-2xl overflow-hidden border border-gold-500/25 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="relative aspect-[4/4] overflow-hidden bg-emerald-950/5">
+                            <img 
+                                src="${product.image}" 
+                                alt="${product.name}" 
+                                class="product-img w-full h-full object-cover transition-transform duration-700"
+                                onerror="this.src='https://placehold.co/600x600/0B3B2B/FAF8F5?text=EMERALD+Jewelry'"
+                            >
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-cream/90 backdrop-blur-xs text-[10px] uppercase tracking-wider text-emerald-950 font-medium border border-gold-500/30">
+                                ${product.stoneType === 'pretioase' ? 'Piatră Prețioasă' : 'Piatră Semiprețioasă'}
+                            </span>
+                            <button 
+                                onclick="openProductModal(${product.id})"
+                                class="absolute bottom-3 right-3 px-4 py-2 rounded-lg bg-emerald-950/85 text-cream text-[11px] uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-emerald-900"
+                            >
+                                Detalii Artizan
+                            </button>
+                        </div>
+
+                        <div class="p-6">
+                            <p class="text-[11px] uppercase tracking-wider text-gold-600 font-medium">${product.stoneLabel}</p>
+                            <h3 class="font-serif text-2xl text-emerald-950 mt-1 group-hover:text-emerald-800 transition-colors">
+                                <button onclick="openProductModal(${product.id})" class="text-left">${product.name}</button>
+                            </h3>
+                            <p class="text-xs text-charcoal/70 mt-2 line-clamp-2 font-light leading-relaxed">
+                                ${product.description}
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-3 border-t border-gold-500/15 flex items-center justify-between">
+                        <div>
+                            <span class="text-[10px] uppercase tracking-wider text-charcoal/50 block">Preț Unicat</span>
+                            <span class="font-serif text-xl font-semibold text-emerald-950">${product.price.toLocaleString('ro-RO')} RON</span>
+                        </div>
+                        <button 
+                            onclick="addToCart(${product.id})"
+                            class="px-4 py-2.5 rounded-lg bg-emerald-900 text-cream text-xs uppercase tracking-wider font-medium hover:bg-gold-600 transition-colors flex items-center gap-2"
+                        >
+                            <i class="fa-solid fa-plus text-[10px]"></i> Adaugă
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Deschidere modal detalii produs
+        window.openProductModal = function(id) {
+            const p = products.find(item => item.id === id);
+            if (!p) return;
+
+            productModalContent.innerHTML = `
+                <div class="aspect-square md:aspect-auto bg-emerald-950">
+                    <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 sm:p-8 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <span class="text-[11px] uppercase tracking-[0.2em] text-gold-600 font-semibold block">${p.stoneLabel}</span>
+                        <h3 class="font-serif text-3xl text-emerald-950">${p.name}</h3>
+                        <p class="font-serif text-2xl font-semibold text-emerald-900">${p.price.toLocaleString('ro-RO')} RON</p>
+                        <p class="text-xs sm:text-sm text-charcoal/80 font-light leading-relaxed">${p.description}</p>
+                        
+                        <div class="p-4 rounded-xl bg-cream-dark border border-gold-500/25">
+                            <p class="text-[11px] uppercase tracking-wider text-emerald-900 font-semibold mb-1">
+                                <i class="fa-solid fa-pen-nib mr-1 text-gold-600"></i> Nota Alexandrei:
+                            </p>
+                            <p class="font-serif italic text-base text-charcoal/90">„${p.artisanNote}”</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <button 
+                            onclick="addToCart(${p.id}); closeProductModal();"
+                            class="w-full py-3.5 bg-emerald-900 text-cream text-xs uppercase tracking-[0.2em] font-medium rounded-lg hover:bg-emerald-800 transition-colors"
+                        >
+                            Adaugă în Coșul Tău
+                        </button>
+                    </div>
+                </div>
+            `;
+            productModal.classList.remove('hidden');
+            productModal.classList.add('flex');
+        };
+
+        function closeProductModal() {
+            productModal.classList.add('hidden');
+            productModal.classList.remove('flex');
+        }
+
+        document.getElementById('close-product-modal').addEventListener('click', closeProductModal);
+        productModal.addEventListener('click', (e) => {
+            if (e.target === productModal) closeProductModal();
+        });
+
+        // Gestionare Coș de Cumpărături
+        window.addToCart = function(id) {
+            const product = products.find(p => p.id === id);
+            if (!product) return;
+
+            const existing = cart.find(item => item.id === id);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ ...product, qty: 1 });
+            }
+            updateCartUI();
+            showToast(`„${product.name}” a fost adăugat în coșul tău.`);
+        };
+
+        window.changeQty = function(id, delta) {
+            const item = cart.find(i => i.id === id);
+            if (!item) return;
+            item.qty += delta;
+            if (item.qty <= 0) {
+                cart = cart.filter(i => i.id !== id);
+            }
+            updateCartUI();
+        };
+
+        function updateCartUI() {
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            const totalPrice = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+            cartBadgeEl.textContent = totalItems;
+            cartTotalEl.textContent = `${totalPrice.toLocaleString('ro-RO')} RON`;
+
+            if (cart.length === 0) {
+                cartItemsContainer.innerHTML = `
+                    <div class="text-center py-12 space-y-3">
+                        <i class="fa-solid fa-bag-shopping text-3xl text-gold-500/50"></i>
+                        <p class="font-serif text-xl text-emerald-950">Coșul tău este gol</p>
+                        <p class="text-xs text-charcoal/60">Explorează bijuteriile lucrate manual de Alexandra.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            cartItemsContainer.innerHTML = cart.map(item => `
+                <div class="flex items-center gap-4 p-3 rounded-xl bg-cream-dark/60 border border-gold-500/20">
+                    <img src="${item.image}" alt="${item.name}" class="w-16 h-16 rounded-lg object-cover">
+                    <div class="flex-1 min-w-0">
+                        <h4 class="font-serif text-base font-semibold text-emerald-950 truncate">${item.name}</h4>
+                        <p class="text-[11px] text-gold-600">${item.price.toLocaleString('ro-RO')} RON</p>
+                        <div class="flex items-center gap-3 mt-2">
+                            <button onclick="changeQty(${item.id}, -1)" class="w-6 h-6 rounded bg-cream border border-gold-500/30 text-xs flex items-center justify-center hover:bg-emerald-900 hover:text-cream">-</button>
+                            <span class="text-xs font-medium">${item.qty}</span>
+                            <button onclick="changeQty(${item.id}, 1)" class="w-6 h-6 rounded bg-cream border border-gold-500/30 text-xs flex items-center justify-center hover:bg-emerald-900 hover:text-cream">+</button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Evenimente Filtre
+        categoryBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                categoryBtns.forEach(b => {
+                    b.classList.remove('bg-emerald-900', 'text-cream');
+                    b.classList.add('bg-cream', 'text-charcoal', 'border', 'border-gold-500/30');
+                });
+                btn.classList.remove('bg-cream', 'text-charcoal', 'border', 'border-gold-500/30');
+                btn.classList.add('bg-emerald-900', 'text-cream');
+                currentCategory = btn.dataset.category;
+                renderProducts();
+            });
+        });
+
+        stoneFilter.addEventListener('change', (e) => {
+            currentStone = e.target.value;
+            renderProducts();
+        });
+
+        // Deschidere/Închidere Coș
+        document.getElementById('cart-open-btn').addEventListener('click', () => {
+            cartDrawer.classList.remove('hidden');
+        });
+        document.getElementById('cart-close-btn').addEventListener('click', () => {
+            cartDrawer.classList.add('hidden');
+        });
+        document.getElementById('cart-backdrop').addEventListener('click', () => {
+            cartDrawer.classList.add('hidden');
+        });
+
+        // Finalizare comandă simulată
+        document.getElementById('checkout-btn').addEventListener('click', () => {
+            if (cart.length === 0) {
+                showToast("Adaugă cel puțin o bijuterie în coș înainte de a finaliza comanda.");
+                return;
+            }
+            cart = [];
+            updateCartUI();
+            cartDrawer.classList.add('hidden');
+            showToast("Mulțumim! Comanda ta a fost înregistrată. Alexandra te va contacta pentru confirmare.");
+        });
+
+        // Formular comandă personalizată
+        document.getElementById('custom-order-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            e.target.reset();
+            showToast("Cererea ta pentru o bijuterie unicat a fost trimisă către Alexandra!");
+        });
+
+        // Meniu mobil
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Inițializare
+        renderProducts();
+        updateCartUI();
+    </script>
+</body>
+</html>
